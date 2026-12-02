@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-01
+# 📊 Product Report - 2026-12-02
 
 ## 🎯 Milestones suivies
 
@@ -122,15 +122,15 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 14 / 119 (11%)
-- Restants : 105
+- Fonctionnels : 16 / 120 (13%)
+- Restants : 104
 - Epics : 16
 
 ### 🐞 Qualité
 
 - Bugs ouverts : 1
-- Bugs fermés : 5
-- Bugs total : 6
+- Bugs fermés : 6
+- Bugs total : 7
 
 ### 🎯 Epics
 
@@ -169,14 +169,14 @@
 - #966 - [EVOL #17] Dissocier de mes compétences une compétence issue d’un référentiel
 - #967 - Modifier un outil national
 - #968 - Supprimer un outil national
-- #969 - [EVOL #2428] Conserver la navigation et les actions lors du passage d'un tableau en cards
+- #969 - [REFACTO] Conserver la navigation et les actions lors du passage d'un tableau en cards
 - #970 - Afficher un message lorsqu'un utilisateur n'est pas reconnu lors de la connexion
 - #971 - [EVOL] Personnaliser les informations de contact en cas de compte non reconnu
 - #972 - Naviguer à l'intérieur de mon activité via le menu latéral
 
 ### 🐞 Bugs ouverts
 
-- #3174 - [BUG] [FE/BE] Bannière d'activité invalide dans le catalogue des activités
+- #3305 - [BUG] Images ne se chargent pas en début de connexion
 
 ---
 
@@ -336,7 +336,7 @@
 - #2842 - Co-construire une page libre avec d'autres apprenants
 - #2844 - Publier et dépublier une page libre
 - #2853 - Consulter les pages libres partagées ou co-construites avec moi
-- #3301 - [EVOL #2096] Étendre l’export apprenant aux formations, compétences, activités, à la biographie et au CV
+- #3301 - [EVOL #2096] Étendre l’export apprenant aux données du parcours, au CV et aux versions des traces
 
 ### 🐞 Bugs ouverts
 
