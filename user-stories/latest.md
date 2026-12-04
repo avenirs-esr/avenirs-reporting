@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-02
+# 📊 Product Report - 2026-12-04
 
 ## 🎯 Milestones suivies
 
@@ -128,9 +128,9 @@
 
 ### 🐞 Qualité
 
-- Bugs ouverts : 1
+- Bugs ouverts : 3
 - Bugs fermés : 6
-- Bugs total : 7
+- Bugs total : 9
 
 ### 🎯 Epics
 
@@ -177,6 +177,8 @@
 ### 🐞 Bugs ouverts
 
 - #3305 - [BUG] Images ne se chargent pas en début de connexion
+- #3312 - [BUG] Le champ date de la période d'une activité se ferme à la sélection
+- #3315 - [BUG] Supression d'un document d'une activité créé un doublon et latence de plateforme
 
 ---
 
