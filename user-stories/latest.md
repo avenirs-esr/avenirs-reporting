@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-04
+# 📊 Product Report - 2026-12-05
 
 ## 🎯 Milestones suivies
 
@@ -122,8 +122,8 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 16 / 120 (13%)
-- Restants : 104
+- Fonctionnels : 16 / 121 (13%)
+- Restants : 105
 - Epics : 16
 
 ### 🐞 Qualité
