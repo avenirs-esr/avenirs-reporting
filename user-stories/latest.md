@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-06
+# 📊 Product Report - 2026-12-07
 
 ## 🎯 Milestones suivies
 
@@ -122,15 +122,15 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 16 / 121 (13%)
-- Restants : 105
+- Fonctionnels : 19 / 122 (15%)
+- Restants : 103
 - Epics : 16
 
 ### 🐞 Qualité
 
-- Bugs ouverts : 3
-- Bugs fermés : 6
-- Bugs total : 9
+- Bugs ouverts : 2
+- Bugs fermés : 8
+- Bugs total : 10
 
 ### 🎯 Epics
 
@@ -172,13 +172,12 @@
 - #969 - [REFACTO] Conserver la navigation et les actions lors du passage d'un tableau en cards
 - #970 - Afficher un message lorsqu'un utilisateur n'est pas reconnu lors de la connexion
 - #971 - [EVOL] Personnaliser les informations de contact en cas de compte non reconnu
-- #972 - Naviguer à l'intérieur de mon activité via le menu latéral
+- #974 - Supprimer une sous-activité d'une activité
 
 ### 🐞 Bugs ouverts
 
 - #3305 - [BUG] Images ne se chargent pas en début de connexion
-- #3312 - [BUG] Le champ date de la période d'une activité se ferme à la sélection
-- #3315 - [BUG] Supression d'un document d'une activité créé un doublon et latence de plateforme
+- #3336 - [BUG] [BE] Suppression bannière erreur 500
 
 ---
 
