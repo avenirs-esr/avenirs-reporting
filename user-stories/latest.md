@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-07
+# 📊 Product Report - 2026-12-08
 
 ## 🎯 Milestones suivies
 
@@ -63,8 +63,8 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 104 / 123 (84%)
-- Restants : 19
+- Fonctionnels : 105 / 123 (85%)
+- Restants : 18
 - Epics : 15
 
 ### 🐞 Qualité
@@ -104,7 +104,6 @@
 - #2115 - 1- [BACK] Alimentation et gestion établissement principal
 - #2116 - 2- [BACK] Alimentation et gestion établissement secondaire
 - #2117 - 3- [BACK] Alimentation et gestion des groupes
-- #2136 - Télécharger les documents joints à un feedback reçu pour l'apprenant
 - #2322 - [EVOL #1149 #960] Identifier l’action de téléchargement d’un document depuis une activité
 - #2363 - [REFACTO] refactor and clean api file structure
 - #2373 - [ENABLER] Déploiement env préproduction
@@ -122,8 +121,8 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 19 / 122 (15%)
-- Restants : 103
+- Fonctionnels : 19 / 130 (14%)
+- Restants : 111
 - Epics : 16
 
 ### 🐞 Qualité
@@ -185,8 +184,8 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 4 / 50 (8%)
-- Restants : 46
+- Fonctionnels : 5 / 52 (9%)
+- Restants : 47
 - Epics : 14
 
 ### 🐞 Qualité
@@ -217,7 +216,6 @@
 - #41 - Consulter le détail d'une AMS
 - #49 - Paramétrer une AMS de type SAé Guidée ou semi-guidée
 - #160 - Rechercher une AMS
-- #195 - Ajouter une trace depuis une page niveau de compétence
 - #203 - Consulter les éléments associés à l’activité d’une AMS
 - #357 - Consulter les compétences visées dans le cadre d'une AMS
 - #361 - Télécharger le contenu de son AMS
@@ -234,6 +232,7 @@
 - #901 - Supprimer une ou plusieurs rubriques d’une fiche futur possible
 - #921 - Consulter le détail d’une fiche futur possible
 - #933 - Gérer les associations d'une fiche futur possible
+- #950 - Modifier une fiche "futur possible"
 
 ### 🐞 Bugs ouverts
 
