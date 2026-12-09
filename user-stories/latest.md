@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-08
+# 📊 Product Report - 2026-12-09
 
 ## 🎯 Milestones suivies
 
@@ -121,15 +121,15 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 19 / 130 (14%)
-- Restants : 111
+- Fonctionnels : 20 / 132 (15%)
+- Restants : 112
 - Epics : 16
 
 ### 🐞 Qualité
 
-- Bugs ouverts : 2
-- Bugs fermés : 8
-- Bugs total : 10
+- Bugs ouverts : 3
+- Bugs fermés : 10
+- Bugs total : 13
 
 ### 🎯 Epics
 
@@ -164,8 +164,8 @@
 - #399 - Consulter le nombre total de niveaux de compétence depuis la liste exhaustive des compétences visées par mes formations actuelles ou passées
 - #961 - Consulter le détail d'une sous-activité dans "Mes activités"
 - #963 - Télécharger mon activité dans "Construire mon projet de vie"
-- #965 - [EVOL #61] Associer une compétence issue d’un référentiel accessible à mes compétences
-- #966 - [EVOL #17] Dissocier de mes compétences une compétence issue d’un référentiel
+- #965 - [EVOL #61 et #17] Gérer les compétences issues des référentiels accessibles dans "Mes autres compétences"
+- #966 - xxxx
 - #967 - Modifier un outil national
 - #968 - Supprimer un outil national
 - #969 - [REFACTO] Conserver la navigation et les actions lors du passage d'un tableau en cards
@@ -176,7 +176,8 @@
 ### 🐞 Bugs ouverts
 
 - #3305 - [BUG] Images ne se chargent pas en début de connexion
-- #3336 - [BUG] [BE] Suppression bannière erreur 500
+- #3375 - [BUG] Prise de recul en erreur au delàs des 3800 caractères
+- #3376 - [BUG] Le tri des demandes de feedback est inversé quand elles sont toutes répondues
 
 ---
 
@@ -184,8 +185,8 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 5 / 52 (9%)
-- Restants : 47
+- Fonctionnels : 5 / 56 (8%)
+- Restants : 51
 - Epics : 14
 
 ### 🐞 Qualité
