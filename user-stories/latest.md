@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-09
+# 📊 Product Report - 2026-12-10
 
 ## 🎯 Milestones suivies
 
@@ -19,8 +19,8 @@
 
 ### 🐞 Qualité
 
-- Bugs ouverts : 1
-- Bugs fermés : 179
+- Bugs ouverts : 0
+- Bugs fermés : 180
 - Bugs total : 180
 
 ### 🎯 Epics
@@ -55,7 +55,6 @@
 
 ### 🐞 Bugs ouverts
 
-- #3299 - [BUG] La date de réception du feedback erronée
 
 ---
 
@@ -121,15 +120,15 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 20 / 132 (15%)
-- Restants : 112
+- Fonctionnels : 21 / 132 (15%)
+- Restants : 111
 - Epics : 16
 
 ### 🐞 Qualité
 
-- Bugs ouverts : 3
-- Bugs fermés : 10
-- Bugs total : 13
+- Bugs ouverts : 7
+- Bugs fermés : 11
+- Bugs total : 18
 
 ### 🎯 Epics
 
@@ -178,6 +177,10 @@
 - #3305 - [BUG] Images ne se chargent pas en début de connexion
 - #3375 - [BUG] Prise de recul en erreur au delàs des 3800 caractères
 - #3376 - [BUG] Le tri des demandes de feedback est inversé quand elles sont toutes répondues
+- #3385 - [BUG] Modalité d'évaluation : les toggles se sélectionnent et disparaissent tout seul
+- #3389 - [BUG] Hover du bouton "Envoyer" élargi dans la gestion du feedback
+- #3390 - [BUG] Quand aucun feedback n'est autorisé, le message est erroné
+- #3392 - [BUG] Faute dans le message de limite de feedback atteinte
 
 ---
 
