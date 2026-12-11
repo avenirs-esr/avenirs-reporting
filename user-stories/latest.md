@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-10
+# 📊 Product Report - 2026-12-11
 
 ## 🎯 Milestones suivies
 
@@ -13,8 +13,8 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 184 / 194 (94%)
-- Restants : 10
+- Fonctionnels : 186 / 194 (95%)
+- Restants : 8
 - Epics : 14
 
 ### 🐞 Qualité
@@ -47,8 +47,6 @@
 - #1062 - Terminer une activité dans "Construire mon projet de vie'
 - #1100 - Associer une compétence déclarée depuis le détail de son activité
 - #1423 - Accessibilité - Garantir l'exploitabilité du MVP par tous les utilisateurs
-- #1677 - Mettre à jour un feedback
-- #1846 - Modifier une activité publiée (avec inscrits)
 - #1985 - Modifier une activité publiée (sans apprenant inscrit)
 - #2046 - [EVOL #1648 #1649 #1650] Consulter et filtrer toutes mes demandes de feedback par activité
 - #3114 - [US] Audit accessibilité
@@ -126,8 +124,8 @@
 
 ### 🐞 Qualité
 
-- Bugs ouverts : 7
-- Bugs fermés : 11
+- Bugs ouverts : 4
+- Bugs fermés : 14
 - Bugs total : 18
 
 ### 🎯 Epics
@@ -178,9 +176,6 @@
 - #3375 - [BUG] Prise de recul en erreur au delàs des 3800 caractères
 - #3376 - [BUG] Le tri des demandes de feedback est inversé quand elles sont toutes répondues
 - #3385 - [BUG] Modalité d'évaluation : les toggles se sélectionnent et disparaissent tout seul
-- #3389 - [BUG] Hover du bouton "Envoyer" élargi dans la gestion du feedback
-- #3390 - [BUG] Quand aucun feedback n'est autorisé, le message est erroné
-- #3392 - [BUG] Faute dans le message de limite de feedback atteinte
 
 ---
 
@@ -340,7 +335,7 @@
 - #2842 - Co-construire une page libre avec d'autres apprenants
 - #2844 - Publier et dépublier une page libre
 - #2853 - Consulter les pages libres partagées ou co-construites avec moi
-- #3301 - [EVOL #2096] Étendre l’export apprenant aux données du parcours, au CV et aux versions des traces
+- #3301 - [EVOL #2096] Étendre l’export apprenant aux données du parcours, aux demandes de feedback, au CV et aux versions des traces
 
 ### 🐞 Bugs ouverts
 
