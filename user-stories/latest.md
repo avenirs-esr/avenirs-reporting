@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-13
+# 📊 Product Report - 2026-12-14
 
 ## 🎯 Milestones suivies
 
@@ -118,14 +118,14 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 21 / 132 (15%)
-- Restants : 111
+- Fonctionnels : 27 / 132 (20%)
+- Restants : 105
 - Epics : 16
 
 ### 🐞 Qualité
 
-- Bugs ouverts : 4
-- Bugs fermés : 14
+- Bugs ouverts : 3
+- Bugs fermés : 15
 - Bugs total : 18
 
 ### 🎯 Epics
@@ -168,14 +168,13 @@
 - #969 - [REFACTO] Conserver la navigation et les actions lors du passage d'un tableau en cards
 - #970 - Afficher un message lorsqu'un utilisateur n'est pas reconnu lors de la connexion
 - #971 - [EVOL] Personnaliser les informations de contact en cas de compte non reconnu
-- #974 - Supprimer une sous-activité d'une activité
+- #976 - Définir le modèle d’un référentiel de compétences
 
 ### 🐞 Bugs ouverts
 
 - #3305 - [BUG] Images ne se chargent pas en début de connexion
 - #3375 - [BUG] Prise de recul en erreur au delàs des 3800 caractères
 - #3376 - [BUG] Le tri des demandes de feedback est inversé quand elles sont toutes répondues
-- #3385 - [BUG] Modalité d'évaluation : les toggles se sélectionnent et disparaissent tout seul
 
 ---
 
