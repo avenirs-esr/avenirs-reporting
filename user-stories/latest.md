@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-14
+# 📊 Product Report - 2026-12-15
 
 ## 🎯 Milestones suivies
 
@@ -13,8 +13,8 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 186 / 194 (95%)
-- Restants : 8
+- Fonctionnels : 187 / 194 (96%)
+- Restants : 7
 - Epics : 14
 
 ### 🐞 Qualité
@@ -47,7 +47,6 @@
 - #1062 - Terminer une activité dans "Construire mon projet de vie'
 - #1100 - Associer une compétence déclarée depuis le détail de son activité
 - #1423 - Accessibilité - Garantir l'exploitabilité du MVP par tous les utilisateurs
-- #1985 - Modifier une activité publiée (sans apprenant inscrit)
 - #2046 - [EVOL #1648 #1649 #1650] Consulter et filtrer toutes mes demandes de feedback par activité
 - #3114 - [US] Audit accessibilité
 
@@ -118,15 +117,15 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 27 / 132 (20%)
-- Restants : 105
+- Fonctionnels : 29 / 132 (21%)
+- Restants : 103
 - Epics : 16
 
 ### 🐞 Qualité
 
 - Bugs ouverts : 3
-- Bugs fermés : 15
-- Bugs total : 18
+- Bugs fermés : 16
+- Bugs total : 19
 
 ### 🎯 Epics
 
@@ -173,8 +172,8 @@
 ### 🐞 Bugs ouverts
 
 - #3305 - [BUG] Images ne se chargent pas en début de connexion
-- #3375 - [BUG] Prise de recul en erreur au delàs des 3800 caractères
 - #3376 - [BUG] Le tri des demandes de feedback est inversé quand elles sont toutes répondues
+- #3403 - [BUG] Widget des demandes de feedback de l'acceuil affiche toujours les demandes quand toutes les demandes sont répondues.
 
 ---
 
