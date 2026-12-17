@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-16
+# 📊 Product Report - 2026-12-17
 
 ## 🎯 Milestones suivies
 
@@ -117,15 +117,15 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 29 / 131 (22%)
-- Restants : 102
+- Fonctionnels : 29 / 130 (22%)
+- Restants : 101
 - Epics : 16
 
 ### 🐞 Qualité
 
 - Bugs ouverts : 3
-- Bugs fermés : 16
-- Bugs total : 19
+- Bugs fermés : 17
+- Bugs total : 20
 
 ### 🎯 Epics
 
@@ -172,8 +172,8 @@
 ### 🐞 Bugs ouverts
 
 - #3305 - [BUG] Images ne se chargent pas en début de connexion
-- #3376 - [BUG] Le tri des demandes de feedback est inversé quand elles sont toutes répondues
 - #3403 - [BUG] Widget des demandes de feedback de l'acceuil affiche toujours les demandes quand toutes les demandes sont répondues.
+- #3410 - [BUG] Noms dans la carte mentale différent dans Safari
 
 ---
 
@@ -274,7 +274,7 @@
 - #202 - Consulter le déroulé des activités d'une AMS
 - #398 - Consulter le nombre d'AMS associées à un niveau de compétence depuis la liste exhaustive des compétences visées par mes formations actuelles ou passées
 - #1321 - Visualiser sous forme de carte mentale les éléments PDV
-- #1322 - Créer la carte mentale
+- #1322 - Gérer les modifications non enregistrées dans la carte mentale
 - #1323 - Ajouter un élément à la carte mentale
 - #1324 - Supprimer un élément de la carte mentale
 - #1325 - Exporter la carte mentale
