@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-17
+# 📊 Product Report - 2026-12-18
 
 ## 🎯 Milestones suivies
 
@@ -117,14 +117,14 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 29 / 130 (22%)
+- Fonctionnels : 30 / 131 (22%)
 - Restants : 101
 - Epics : 16
 
 ### 🐞 Qualité
 
-- Bugs ouverts : 3
-- Bugs fermés : 17
+- Bugs ouverts : 2
+- Bugs fermés : 18
 - Bugs total : 20
 
 ### 🎯 Epics
@@ -172,7 +172,6 @@
 ### 🐞 Bugs ouverts
 
 - #3305 - [BUG] Images ne se chargent pas en début de connexion
-- #3403 - [BUG] Widget des demandes de feedback de l'acceuil affiche toujours les demandes quand toutes les demandes sont répondues.
 - #3410 - [BUG] Noms dans la carte mentale différent dans Safari
 
 ---
