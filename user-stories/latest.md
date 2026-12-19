@@ -1,4 +1,4 @@
-# 📊 Product Report - 2026-12-18
+# 📊 Product Report - 2026-12-19
 
 ## 🎯 Milestones suivies
 
@@ -117,7 +117,7 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 30 / 131 (22%)
+- Fonctionnels : 34 / 135 (25%)
 - Restants : 101
 - Epics : 16
 
@@ -161,7 +161,7 @@
 - #961 - Consulter le détail d'une sous-activité dans "Mes activités"
 - #963 - Télécharger mon activité dans "Construire mon projet de vie"
 - #965 - [EVOL #61 et #17] Gérer les compétences issues des référentiels accessibles dans "Mes autres compétences"
-- #966 - xxxx
+- #966 - Renouveler un jeton API
 - #967 - Modifier un outil national
 - #968 - Supprimer un outil national
 - #969 - [REFACTO] Conserver la navigation et les actions lors du passage d'un tableau en cards
@@ -180,8 +180,8 @@
 
 ### 📈 Progression
 
-- Fonctionnels : 5 / 58 (8%)
-- Restants : 53
+- Fonctionnels : 5 / 61 (8%)
+- Restants : 56
 - Epics : 14
 
 ### 🐞 Qualité
